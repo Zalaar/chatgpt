@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.25) transparent;
+}
+
+body {
+  @apply bg-cyber-window text-zinc-100 antialiased;
+  margin: 0;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.cyber-card {
+  @apply rounded-lib border border-white/5 bg-cyber-surface;
+}
+
+.cyber-headerbar {
+  @apply h-[46px] bg-cyber-header rounded-t-lib border-b border-white/10 flex items-center justify-center px-4;
+}
+
+.cyber-input {
+  @apply w-full rounded-xl border border-cyber-accent/60 bg-cyber-input px-4 py-3 outline-none transition-shadow duration-150;
+}
+
+.cyber-input:focus {
+  @apply shadow-glow border-cyber-accent;
+}
